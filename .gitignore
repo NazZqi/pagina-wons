@@ -2,3 +2,5 @@ data/puntos.json
 data/puntos.json.tmp
 *.env
 .taste-skill/
+AGENTS.local.md
+.claude/launch.json
